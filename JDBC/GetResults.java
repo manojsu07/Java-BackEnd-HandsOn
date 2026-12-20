@@ -1,13 +1,11 @@
-import java.sql.Connection;
-import java.sql.DriverManager;
-import java.sql.ResultSet;
-import java.sql.Statement;
 
-public class Connect {
+import java.sql.*;
+
+public class GetResults {
     public static void main(String[] args) {
         try {
 
-            // Step 1 Loading the MySQL Driver
+            // Step 1 Loadingy87+]=[-p0o990-\\=-09pi[i0-=98]] the MySQL Driver
             Class.forName("com.mysql.cj.jdbc.Driver");
 
             // Step 2 Establishing Connection
