@@ -2,11 +2,21 @@
 
 <h2>Overview</h2>
 <p>
-This folder contains hands-on exercises covering JDBC
+This folder contains hands-on operations of JDBC
 (Java Database Connectivity) using Java and MySQL.
 </p>
 
-<h2>Topics Covered</h2>
+<h2>Programs</h2>
+<ul>
+    <li>Insert.java - Insert records</li>
+    <li>GetResults.java - Retrieve records</li>
+    <li>Updating.java - Update records.</li>
+    <li>Deleting.java - Delete records</li>
+    <li>StoredProcedure.java - Execute stored procedures.</li>
+    <li>TransactionOp.java - Transactions using commit and rollback.</li>
+</ul>
+
+<h2>Highlights</h2>
 <ul>
     <li>Loading and Registering JDBC Drivers</li>
     <li>Establishing Database Connections</li>
@@ -19,7 +29,7 @@ This folder contains hands-on exercises covering JDBC
     <li>Exception Handling</li>
 </ul>
 
-<h2>Technologies Used</h2>
+<h2>Technologies</h2>
 <ul>
     <li>Java</li>
     <li>MySQL</li>
@@ -28,7 +38,7 @@ This folder contains hands-on exercises covering JDBC
     <li>Eclipse IDE / VS Code</li>
 </ul>
 
-<h2>Learning Outcomes</h2>
+<h2>Experienced</h2>
 <ul>
     <li>Connect Java applications to MySQL databases.</li>
     <li>Execute SQL queries using JDBC.</li>
@@ -38,9 +48,3 @@ This folder contains hands-on exercises covering JDBC
     <li>Manage transactions using commit and rollback.</li>
     <li>Handle SQL exceptions and database resources.</li>
 </ul>
-
-<h2>Purpose</h2>
-<p>
-To strengthen my understanding of database connectivity
-and backend development through practical JDBC exercises.
-</p>
