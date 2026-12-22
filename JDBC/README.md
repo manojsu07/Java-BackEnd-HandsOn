@@ -2,30 +2,21 @@
 
 <h2>Overview</h2>
 <p>
-A collection of hands-on JDBC exercises using Java and MySQL,
-covering database operations, stored procedures, and transactions.
+This folder contains hands-on exercises covering JDBC
+(Java Database Connectivity) using Java and MySQL.
 </p>
 
-<h2>Programs Implemented</h2>
+<h2>Topics Covered</h2>
 <ul>
-    <li>Insert.java - Insert records into a database.</li>
-    <li>GetResults.java - Retrieve records using ResultSet.</li>
-    <li>Updating.java - Update existing records.</li>
-    <li>Deleting.java - Delete records from a database.</li>
-    <li>StoredProcedure.java - Execute stored procedures.</li>
-    <li>TransactionOp.java - Perform transactions using commit and rollback.</li>
-</ul>
-
-<h2>Concepts Practiced</h2>
-<ul>
-    <li>JDBC Driver and Database Connection</li>
-    <li>Statement and PreparedStatement</li>
-    <li>ResultSet</li>
-    <li>CRUD Operations</li>
-    <li>CallableStatement and Stored Procedures</li>
-    <li>Transaction Management</li>
-    <li>Commit and Rollback</li>
-    <li>SQLException Handling</li>
+    <li>Loading and Registering JDBC Drivers</li>
+    <li>Establishing Database Connections</li>
+    <li>Statement Interface</li>
+    <li>PreparedStatement Interface</li>
+    <li>ResultSet Interface</li>
+    <li>CRUD Operations (Create, Read, Update, Delete)</li>
+    <li>JDBC Transaction Management</li>
+    <li>Commit and Rollback Operations</li>
+    <li>Exception Handling</li>
 </ul>
 
 <h2>Technologies Used</h2>
@@ -34,10 +25,22 @@ covering database operations, stored procedures, and transactions.
     <li>MySQL</li>
     <li>JDBC API</li>
     <li>MySQL Connector/J</li>
+    <li>Eclipse IDE / VS Code</li>
 </ul>
 
-<h2>Learning Objective</h2>
+<h2>Learning Outcomes</h2>
+<ul>
+    <li>Connect Java applications to MySQL databases.</li>
+    <li>Execute SQL queries using JDBC.</li>
+    <li>Perform database CRUD operations.</li>
+    <li>Use PreparedStatement for parameterized queries.</li>
+    <li>Retrieve records using ResultSet.</li>
+    <li>Manage transactions using commit and rollback.</li>
+    <li>Handle SQL exceptions and database resources.</li>
+</ul>
+
+<h2>Purpose</h2>
 <p>
-To understand database connectivity and perform SQL operations
-using Java JDBC through practical exercises.
+To strengthen my understanding of database connectivity
+and backend development through practical JDBC exercises.
 </p>
