@@ -2,7 +2,7 @@
 
 ## 📌 Overview
 
-A simple console-based Student Management System developed using Java, JDBC, and MySQL.
+A simple console-based Student Details Operation developed using Java, JDBC, and MySQL.
 
 This mini-project demonstrates database connectivity and basic SQL operations through a menu-driven application.
 
