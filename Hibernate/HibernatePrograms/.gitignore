@@ -1,0 +1,39 @@
+# Maven build files
+target/
+**/target/
+
+# Eclipse files
+.metadata/
+.settings/
+.project
+.classpath
+
+# Java compiled files
+*.class
+*.log
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Local Hibernate configuration containing DB credentials
+**/hibernate.cfg.xml
+
+.project
+.classpath
+.settings/
+**/target/
