@@ -1,4 +1,4 @@
-package com.HibernatePrograms.Entity;
+package com.CRUD.Operations;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;

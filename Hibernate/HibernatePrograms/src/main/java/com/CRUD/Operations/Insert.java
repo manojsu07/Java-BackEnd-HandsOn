@@ -1,11 +1,11 @@
-package com.HibernatePrograms.Entity;
+package com.CRUD.Operations;
 
 import org.hibernate.cfg.Configuration;
 import org.hibernate.Transaction;
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
 
-public class App {
+public class Insert {
     public static void main(String[] args) {
     	try {
     		
